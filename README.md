@@ -55,7 +55,7 @@ Também curto videogames e tecnologia. Estou sempre em busca de novos conhecimen
 Vamos conversar sobre tecnologia, games ou projetos? Você me encontra por aqui:
 
 - 💼 [Meu LinkedIn](https://www.linkedin.com/in/pedro-henrique-lemos-ferreira/)
-- 📄 [Meu currículo (PDF)](https://drive.google.com/file/d/1jDINqK18SThayjF1Cq9HNyIwb74UTRN0/view?usp=drive_link)
+- 📄 [Meu currículo (PDF)](https://drive.google.com/file/d/1-t59d2ms_oh3cON3uHB8bkwDfanPnxwZ/view?usp=sharing)
 - 🐙 [GitHub](https://github.com/itsmepedrinho)
 
 ---
