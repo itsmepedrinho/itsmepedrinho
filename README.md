@@ -1,16 +1,22 @@
 <div align="center">
 
-![Setup gamer e tecnológico](https://raw.githubusercontent.com/itsmepedrinho/itsmepedrinho/b132baf5c32230dc41d2df59e523a56aa2be060a/github-profile-banner.jpeg)
+![Setup gamer e tecnológico](./github-profile-banner.jpeg)
 
-# 👋 Hello, World! It’s me, Pedro Henrique 🙂​
+# 👋 Hello, World! It’s me, Pedro Henrique 🙂
+
+![Analista de Sistemas Júnior | SQL, Oracle e Crystal Reports | Estudando C# e .NET](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Analista+de+Sistemas+J%C3%BAnior;SQL+%7C+Oracle+%7C+Crystal+Reports;Estudando+C%23+e+.NET;Gamer+nas+horas+vagas+%F0%9F%8E%AE)
 
 💻 Entusiasta de tecnologia | 🎮 Gamer | 🇧🇷 Brasil
 
 Explorando tecnologia, desenvolvendo minhas habilidades em software e sempre pronto para a próxima fase.
 
+🇺🇸 *IT professional with 11+ years of corporate experience. Currently a Junior Systems Analyst building Crystal Reports and writing Oracle SQL queries, now leveling up in C# and .NET.*
+
 </div>
 
 ## 👨‍💻 About me
+
+**🏆 +11 anos em TI • 🗄️ Oracle SQL • 📊 Relatórios para o DETRAN.RJ**
 
 Sou profissional de TI com **mais de 11 anos de experiência em ambiente corporativo**, atuando na Montreal Informática, alocado no DETRAN.RJ. Hoje trabalho como **Analista de Sistemas Júnior**, criando e mantendo relatórios com Crystal Reports e Visual Studio e escrevendo consultas SQL em bancos Oracle.
 
@@ -50,13 +56,20 @@ Também curto videogames e tecnologia. Estou sempre em busca de novos conhecimen
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsmepedrinho&layout=compact&theme=tokyonight&hide_border=true)
 
+## 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmepedrinho/itsmepedrinho/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsmepedrinho/itsmepedrinho/output/github-snake.svg" />
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/itsmepedrinho/itsmepedrinho/output/github-snake.svg" />
+</picture>
+
 ## 💬 Connect
 
 Vamos conversar sobre tecnologia, games ou projetos? Você me encontra por aqui:
 
 - 💼 [Meu LinkedIn](https://www.linkedin.com/in/pedro-henrique-lemos-ferreira/)
 - 📄 [Meu currículo (PDF)](https://drive.google.com/file/d/1-t59d2ms_oh3cON3uHB8bkwDfanPnxwZ/view?usp=sharing)
-- 🐙 [GitHub](https://github.com/itsmepedrinho)
 
 ---
 
